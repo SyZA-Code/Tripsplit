@@ -1,0 +1,28 @@
+*.iml
+.gradle/
+/local.properties
+/.idea/
+.DS_Store
+build/
+/captures
+.externalNativeBuild
+.cxx
+.kotlin/
+
+# Rendered Compose previews for local review
+/preview-*.png
+/build-log.txt
+
+# Ktor dev server: local H2 database + logs
+/server/data/
+/server-log.txt
+/server-run-log.txt
+
+# Release signing (never commit; back these up somewhere safe)
+/keystore/
+/keystore.properties
+*.jks
+/render-log.txt
+
+# Built APKs: attach to a GitHub Release instead of committing
+/dist/
